@@ -87,7 +87,7 @@ function Expierence() {
       ],
       points: [
         "Engineered scalable RESTful APIs using Node.js, Express.js and MySQL with JWT authentication and role-based authorization.",
-        "Led development of 10+ backend modules and 5+ React.js frontend modules including Event Management, Meetings, Corporate Hierarchy, Plant Visits, Attendance, Results, Feedback, and Onboarding.",
+        "Led development of 6+ backend modules and 5+ React.js frontend modules including Event Management, Meetings, Corporate Hierarchy, Plant Visits, Attendance, Results, Feedback, and Onboarding.",
         "Redesigned complex MySQL queries and reusable service layers, improving API response times by up to 60%.",
         "Integrated WhatsApp notifications, Firebase Cloud Messaging (FCM), Google Meet API and QR code generation, along with automated cron jobs to streamline communication and scheduling.",
         "Automated secure file upload, Excel bulk import and validation pipelines, reducing manual data entry effort by 50%.",

@@ -75,7 +75,7 @@ export default function Home() {
         <Herosection  />
         <JourneySection />
         <Expierence />
-        <ProjectsInfusyx />
+        {/* <ProjectsInfusyx /> */}
         <Skills />
         <Project />
         <Education />

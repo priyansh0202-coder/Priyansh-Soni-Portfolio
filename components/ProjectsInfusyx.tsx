@@ -429,7 +429,6 @@ function InfusyxProjects() {
                     </div>
                 </ScrollAnimation>
 
-                {/* Kaptify Card */}
                 <ScrollAnimation direction="up" delay={0.2}>
                     <div className="group relative overflow-hidden rounded-2xl border border-violet-500/70 bg-black/80 shadow-[0_0_45px_-15px_rgba(139,92,246,0.5)] transition-all duration-500 hover:shadow-[0_0_65px_-15px_rgba(139,92,246,0.7)]">
                         {/* Glow */}
@@ -446,7 +445,7 @@ function InfusyxProjects() {
                                         </div>
 
                                         <h3 className="text-3xl font-bold text-white sm:text-4xl">
-                                            Kaptify
+                                            Corporate-Engagement Platform
                                         </h3>
 
                                         <span className="flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-400">
@@ -456,11 +455,11 @@ function InfusyxProjects() {
                                     </div>
 
                                     <p className="mt-4 text-base font-medium text-violet-400">
-                                        Corporate Investor Relations Analytics Management
+                                        Corporate Investor Relations & Engagement Platform
                                     </p>
 
                                     <p className="mt-5 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">
-                                        Kaptify is a professional investor relations and corporate connectivity platform that bridges the gap between corporates, investors, analysts and the capital markets.
+                                        An enterprise-grade platform designed to streamline investor relations, corporate connectivity, and stakeholder engagement across the capital markets.
                                     </p>
 
                                     {/* Technologies */}
@@ -488,7 +487,7 @@ function InfusyxProjects() {
                                 </div>
 
                                 {/* View Button */}
-                                <div className="mt-7">
+                                {/* <div className="mt-7">
                                     <Button
                                         variant="outline"
                                         asChild
@@ -505,7 +504,7 @@ function InfusyxProjects() {
                                             </span>
                                         </a>
                                     </Button>
-                                </div>
+                                </div> */}
                             </div>
 
                             {/* Right - Analytics */}

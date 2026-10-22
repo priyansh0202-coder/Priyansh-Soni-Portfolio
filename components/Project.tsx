@@ -35,32 +35,6 @@ function Project() {
       },
     },
     {
-      title: "WorkManager App",
-      description:
-        "Task management application built with Next.js, React, and MongoDB. Features include secure authentication, responsive design, and efficient task organization.",
-      tech: [
-        "Next.js",
-        "React",
-        "MongoDB",
-        "Tailwind CSS",
-        "JWT",
-        "GitHub Actions",
-        "CI/CD Pipeline",
-      ],
-      metric: "1.8K",
-      metricLabel: "Tasks",
-      growth: "+19.8%",
-      graph: [18, 30, 25, 38, 31, 46, 40, 57, 50, 64],
-      color: "text-orange-400",
-      accentBg: "bg-orange-500/10",
-      accentBorder: "border-orange-500/20",
-      glow: "hover:border-orange-500/50 hover:shadow-[0_0_35px_-10px_rgba(249,115,22,0.35)]",
-      links: {
-        live: "https://task-nest-app-next-js.vercel.app/login",
-        github: "https://github.com/priyansh0202-coder/TaskNest---App---Next.js",
-      },
-    },
-    {
       title: "Sales CRM Platform",
       description:
         "Full-stack Sales CRM platform enabling teams to manage leads, deal pipelines, and activity tracking with a dynamic analytics dashboard powered by optimized MongoDB aggregation queries.",
@@ -84,6 +58,32 @@ function Project() {
       links: {
         live: "https://crm-frontend-tan-one.vercel.app/",
         github: "https://github.com/priyansh0202-coder/crm-frontend",
+      },
+    },
+    {
+      title: "WorkManager App",
+      description:
+        "Task management application built with Next.js, React, and MongoDB. Features include secure authentication, responsive design, and efficient task organization.",
+      tech: [
+        "Next.js",
+        "React",
+        "MongoDB",
+        "Tailwind CSS",
+        "JWT",
+        "GitHub Actions",
+        "CI/CD Pipeline",
+      ],
+      metric: "1.8K",
+      metricLabel: "Tasks",
+      growth: "+19.8%",
+      graph: [18, 30, 25, 38, 31, 46, 40, 57, 50, 64],
+      color: "text-orange-400",
+      accentBg: "bg-orange-500/10",
+      accentBorder: "border-orange-500/20",
+      glow: "hover:border-orange-500/50 hover:shadow-[0_0_35px_-10px_rgba(249,115,22,0.35)]",
+      links: {
+        live: "https://task-nest-app-next-js.vercel.app/login",
+        github: "https://github.com/priyansh0202-coder/TaskNest---App---Next.js",
       },
     },
     {
