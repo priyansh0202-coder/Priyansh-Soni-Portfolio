@@ -81,16 +81,17 @@ function Expierence() {
         "MySQL",
         "React.js",
         "JWT",
-        "Firebase FCM",
-        "WhatsApp API",
-        "Google Meet API",
+        "AWS Elastic Beanstalk",
+        "AWS S3",
+        "Amazon RDS",
       ],
       points: [
         "Engineered scalable RESTful APIs using Node.js, Express.js and MySQL with JWT authentication and role-based authorization.",
-        "Led development of 6+ backend modules and 5+ React.js frontend modules including Event Management, Meetings, Corporate Hierarchy, Plant Visits, Attendance, Results, Feedback, and Onboarding.",
+        "Built and shipped 6+ backend and 5+ React.js frontend modules for an enterprise corporate-engagement platform, spanning Event Management, Meetings, Corporate Hierarchy, Plant Visits, Attendance, Results, Feedback, and Onboarding",
         "Redesigned complex MySQL queries and reusable service layers, improving API response times by up to 60%.",
-        "Integrated WhatsApp notifications, Firebase Cloud Messaging (FCM), Google Meet API and QR code generation, along with automated cron jobs to streamline communication and scheduling.",
-        "Automated secure file upload, Excel bulk import and validation pipelines, reducing manual data entry effort by 50%.",
+        "Deployed and managed backend infrastructure using AWS Elastic Beanstalk, integrated Amazon S3 for secure file storage, and worked with Amazon RDS(MySQL) for database management and connectivity.",
+        "Refactored repetitive controller logic into reusable service layers, reducing code duplication across 6+ modules and cutting the time required to add each new module.",
+        "Automated secure file upload and Excel bulk-import pipelines with server-side validation and row-level error reporting, cutting manual data entry by 50 % during onboarding."
       ],
     },
     {
@@ -117,7 +118,7 @@ function Expierence() {
         "JWT",
       ],
       points: [
-        "Delivered full-stack features using React.js, Next.js, Node.js, Express.js and PostgreSQL for applications used by 5,000+ users.",
+        "Developed and maintained full-stack features using React.js, Node.js, Express.js, and PostgreSQL for enterprise web applications.",
         "Built RESTful APIs using Node.js and Express.js with JWT authentication, role-based access control and secure workflows.",
         "Reduced runtime errors through strict TypeScript type enforcement and consistent code review practices.",
         "Enhanced application performance using code splitting, lazy loading and component-level optimizations for faster load times and smoother UX.",

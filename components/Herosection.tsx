@@ -193,7 +193,7 @@ function Herosection() {
 
                 {/* Description */}
                 <p className="text-base md:text-lg text-white/50 mb-14 px-4 max-w-5xl mx-auto">
-                    A Software Developer skilled in JavaScript, React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MySQL and MongoDB. Experienced in developing and optimizing RESTful APIs, debugging issues, and enhancing application performance. Skilled at problem-solving, collaborating with teams, and quickly adapting to new technologies.
+                    A Full Stack Developer skilled in JavaScript, React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MySQL and MongoDB. Experienced in developing and optimizing RESTful APIs, debugging issues, and enhancing application performance. Skilled at problem-solving, collaborating with teams, and quickly adapting to new technologies.
                 </p>
 
                 {/* Social Buttons */}
